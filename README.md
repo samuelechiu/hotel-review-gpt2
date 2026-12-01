@@ -14,7 +14,7 @@ I fine-tuned GPT-2 (124M parameters) on 100,000 Booking.com hotel reviews for ne
 
 Fine-tuning reduced perplexity by **79%**.
 
-**Sentiment classifier (extra credit):** 94.0% accuracy, precision 0.940, recall 0.941, F1 0.940 on 4,000 held-out reviews.
+**Sentiment classifier:** 94.0% accuracy, precision 0.940, recall 0.941, F1 0.940 on 4,000 held-out reviews.
 
 ![Training and validation loss](loss_curve.png)
 
